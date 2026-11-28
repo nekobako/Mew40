@@ -13,6 +13,7 @@
   },
   "features": {
     "bootmagic": true,
+    "console": true,
     "extrakey": true,
     "nkro": true,
     "rgb_matrix": true
